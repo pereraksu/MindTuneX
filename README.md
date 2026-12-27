@@ -1,311 +1,424 @@
-MindTuneX 🧠✨
 
-An AI-powered emotional wellness and mood intelligence platform built using the MERN stack and NLP technologies.
-MindTuneX helps users understand emotional patterns through journal analysis, AI-driven mood detection, emotional insights, personalized support recommendations, and mental wellness analytics.
+<div align="center">
 
+<img src="./MindTunex_Banner.jpeg" alt="MindTuneX Project Banner" width="100%" />
 
-🌟 Features
+<br/>
 
-👤 User Features
+![Project](https://img.shields.io/badge/Project-Final_Year_Project-0369A1?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-NLP-0891B2?style=for-the-badge)
+![Development](https://img.shields.io/badge/Development-Full_Stack-172554?style=for-the-badge)
 
-Secure Authentication & Authorization
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-Daily AI Journal System
+**Understanding emotions through artificial intelligence and thoughtful software engineering.**
 
-Emotion Detection using NLP
+[Overview](#project-overview) •
+[Features](#key-features) •
+[AI & ML](#ai--machine-learning) •
+[Architecture](#system-architecture) •
+[Installation](#installation--setup)
 
-Mood Analysis Dashboard
+</div>
 
-Mood History Tracking
+---
 
-Weekly Emotional Insights
+## Project Overview
 
-Personalized Emotional Support
+**MindTuneX** is an AI-powered emotional wellness and mood intelligence platform developed using the MERN stack and Natural Language Processing (NLP).
 
-AI-generated Recommendations
+The platform combines intelligent journal analysis, emotion classification, interactive mood analytics, personalized wellness recommendations, and administrative risk monitoring within a unified full-stack application.
 
-Music & Audio Therapy Suggestions
+MindTuneX was developed as a final-year Computer Science project, exploring the integration of artificial intelligence and modern software engineering to support emotional awareness and mental wellness.
 
-PDF Wellness Report Generation
+### Project Objectives
 
-AI Chatbot Support
+- Identify emotional states through AI-powered journal analysis.
+- Provide meaningful insights into emotional patterns.
+- Deliver personalized wellness recommendations.
+- Support emotional risk identification and administrative monitoring.
+- Integrate machine learning services with a modern full-stack web application.
 
-Dark / Light Theme Toggle
+---
 
-Responsive Modern UI
+## Key Features
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### User Features
 
-🛡️ Admin Features
+- Secure authentication and authorization
+- Daily AI-powered journal system
+- NLP-based emotion detection
+- Interactive mood analytics dashboard
+- Mood history tracking
+- Weekly emotional insights
+- Personalized emotional support
+- AI-generated recommendations
+- Music and audio therapy suggestions
+- Downloadable PDF wellness reports
+- AI chatbot support
+- Dark and light theme
+- Responsive user interface
 
-Admin Dashboard Analytics
+</td>
+<td width="50%" valign="top">
 
-Manage Platform Users
+### Admin Features
 
-High-Risk Emotion Detection
+- Administrative dashboard
+- Platform user management
+- High-risk emotion detection
+- Risk alert monitoring
+- System analytics and reports
+- User wellness monitoring
+- Executive PDF report export
+- Role-based access control
 
-Risk Alert Monitoring
+</td>
+</tr>
+</table>
 
-System Analytics Reports
+---
 
-User Wellness Monitoring
+## AI & Machine Learning
 
-Executive PDF Report Export
+MindTuneX integrates a DistilBERT-based Natural Language Processing service to analyze journal entries and classify emotional states.
 
+### Supported Emotions
 
+| | | | |
+| :---: | :---: | :---: | :---: |
+| Joy | Calm | Stress | Anxiety |
+| Sadness | Anger | Fatigue | Love |
+| Fear | Disgust | Surprise | Neutral |
 
-🧠 AI / Machine Learning Features
+### AI Technologies
 
-MindTuneX integrates Natural Language Processing (NLP) to analyze user journal entries and identify emotional states.
+- DistilBERT
+- Hugging Face Transformers
+- PyTorch
+- Natural Language Processing
+- Multi-class emotion classification
+- Sentiment analysis
+- Explainable AI concepts
+- FastAPI-based model integration
 
-Supported Emotions
+### Emotion Analysis Workflow
 
-Joy
+```mermaid
+flowchart TD
+    A[User Journal Entry] --> B[Backend API]
+    B --> C[FastAPI AI Service]
+    C --> D[Text Processing]
+    D --> E[DistilBERT Model]
+    E --> F[Emotion Classification]
+    F --> G[Emotional Insights]
+    G --> H[Wellness Recommendations]
+    G --> I[Mood Analytics]
+    G --> J[Risk Monitoring]
+```
 
-Calm
+---
 
-Stress
+## System Architecture
 
-Anxiety
+The platform follows a modular architecture that separates the frontend, backend, database, and artificial intelligence service.
 
-Sadness
+```mermaid
+flowchart TD
+    U[User / Administrator] --> F[React Frontend]
+    F <-->|REST API| B[Node.js and Express Backend]
+    B <-->|Data Storage| D[(MongoDB)]
+    B <-->|AI Inference| A[FastAPI AI Service]
+    A --> M[DistilBERT Emotion Model]
 
-Anger
+    style F fill:#0D2137,stroke:#38BDF8,color:#FFFFFF
+    style B fill:#0D2137,stroke:#38BDF8,color:#FFFFFF
+    style A fill:#0D2137,stroke:#38BDF8,color:#FFFFFF
+    style D fill:#0D2137,stroke:#38BDF8,color:#FFFFFF
+    style M fill:#0D2137,stroke:#38BDF8,color:#FFFFFF
+```
 
-Fatigue
+| Component | Responsibility |
+| --- | --- |
+| Frontend | User interface, dashboards and visualization |
+| Backend | Authentication, business logic and REST APIs |
+| Database | User records, journal entries and wellness data |
+| AI Service | NLP inference and emotion classification |
 
-Love
+---
 
-Fear
+## Technology Stack
 
-Disgust
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Surprise
+### Frontend
 
-Neutral
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind&theme=dark" />
 
+- React.js
+- Tailwind CSS
+- React Router DOM
+- Recharts
+- jsPDF
+- html-to-image
 
-AI Technologies
+### Backend
 
-DistilBERT
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
 
-Transformers
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT Authentication
 
-PyTorch
+</td>
+<td width="50%" valign="top">
 
-FastAPI AI Service
+### Artificial Intelligence
 
-Emotion Classification
+<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi&theme=dark" />
 
-Sentiment Analysis
+- Python
+- PyTorch
+- DistilBERT
+- Hugging Face Transformers
+- FastAPI
 
-Explainable AI Concepts
+### Development Tools
 
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
+- Git
+- GitHub
+- Visual Studio Code
+- Postman
 
-🛠️ Tech Stack
+</td>
+</tr>
+</table>
 
-Frontend
+---
 
-React.js
+## Core Functionalities
 
-Tailwind CSS
+### Intelligent Journal Analysis
 
-Recharts
+Users can submit daily journal entries, which are analyzed using natural language processing to identify emotional states and generate meaningful emotional insights.
 
-React Router DOM
+### Mood Analytics
 
-jsPDF
+Interactive dashboards visualize emotional trends, mood distributions, historical patterns, and weekly wellness insights.
 
-html-to-image
+### Personalized Wellness Support
 
+Based on detected emotions, the platform provides:
 
-Backend
+- Personalized wellness recommendations
+- Emotional support suggestions
+- Music and audio recommendations
+- Supportive guidance
 
-Node.js
+### Emotional Risk Monitoring
 
-Express.js
+The platform identifies potentially high-risk emotional entries and supports administrative review through risk monitoring and alerts.
 
-MongoDB
+### PDF Reporting
 
-JWT Authentication
+MindTuneX supports downloadable reports for:
 
+- User mood analysis
+- Emotional wellness analytics
+- Administrative system reports
 
-AI Service
+---
 
-Python
+## UI/UX Design
 
-FastAPI
+The application focuses on an accessible, responsive, and visually engaging user experience.
 
-HuggingFace Transformers
+- Modern glassmorphism-inspired interface
+- Dark and light theme support
+- Responsive layouts
+- Interactive data visualizations
+- Smooth interface animations
+- Emotion-based color system
+- User-friendly dashboard navigation
 
-DistilBERT
+---
 
+## Project Structure
 
-📂 Project Structure
-
+```text
 MindTuneX/
 │
-├── frontend/
-│   ├── src/
-│   │   ├── api/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   ├── routes/
-│   │   └── utils/
+├── client/          # React frontend application
+├── server/          # Node.js and Express backend
+├── ai-service/      # Python NLP and AI service
 │
-├── backend/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   └── server.js
-│
-├── ai-service/
-│   ├── model/
-│   ├── main.py
-│   └── requirements.txt
-│
+├── .gitignore
+├── mindtunex-banner.webp
 └── README.md
+```
 
+---
 
-🚀 Installation
+## Installation & Setup
 
-1️⃣ Clone Repository
+### Prerequisites
 
+Ensure the following tools are installed:
+
+- Node.js and npm
+- Python and pip
+- Git
+- MongoDB or MongoDB Atlas
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/pereraksu/MindTuneX.git
 cd MindTuneX
+```
 
+### 2. Install Frontend Dependencies
 
-2️⃣ Install Frontend Dependencies
-
-cd frontend
+```bash
+cd client
 npm install
+cd ..
+```
 
+### 3. Install Backend Dependencies
 
-3️⃣ Install Backend Dependencies
-
-cd backend
+```bash
+cd server
 npm install
+cd ..
+```
 
+### 4. Install AI Service Dependencies
 
-4️⃣ Install AI Service Dependencies
-
+```bash
 cd ai-service
 pip install -r requirements.txt
+cd ..
+```
 
+---
 
-⚙️ Environment Variables
+## Environment Configuration
 
-Create a .env file inside backend folder.
+Create a `.env` file inside the `server` directory.
 
+```env
 PORT=5000
-MONGO_URI=mongodb+srv://sasiniuththara341_db_user:<Sasini2002>@mindtunex-cluster.hkr8yqo.mongodb.net/?appName=mindtunex-cluster
-JWT_SECRET=mindtunex_super_secret_2026
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secure_jwt_secret
 AI_SERVICE_URL=http://localhost:8000
+```
 
+Replace the placeholder values with your own environment configuration.
 
-▶️ Run the Project
+**Important:** Never commit actual credentials, API keys, database connection strings, or authentication secrets to a public repository.
 
-Frontend
+---
 
+## Running the Application
+
+Open three separate terminals from the project root directory.
+
+### Terminal 1 — Frontend
+
+```bash
+cd client
 npm run dev
+```
 
-Backend
+### Terminal 2 — Backend
 
+```bash
+cd server
 npm run server
+```
 
-AI Service
+### Terminal 3 — AI Service
 
+```bash
+cd ai-service
 python -m uvicorn app.main:app --reload --port 8000
+```
 
+---
 
-📊 Key Functionalities
+## Security & Privacy
 
-✍️ Journal Analysis
+MindTuneX incorporates authentication and access control mechanisms, including:
 
-Users can submit daily journal entries which are analyzed using AI to detect emotional states and sentiment polarity.
+- JWT-based authentication
+- Protected application routes
+- Administrative authorization
+- Role-based access control
+- Environment-based configuration
 
+### Responsible AI
 
-📈 Mood Analytics
+MindTuneX is an academic emotional wellness support platform.
 
-The platform visualizes emotional trends and mood distributions using interactive charts and reports.
+AI-generated emotional insights and wellness recommendations are intended to support emotional awareness and are not a substitute for professional mental health advice, clinical diagnosis, or emergency support.
 
+---
 
-🆘 Emotional Support
+## Future Enhancements
 
-Based on detected emotions, MindTuneX provides:
+- Real-time emotion monitoring
+- Voice-based emotion analysis
+- Therapist integration
+- Advanced AI conversational companion
+- Multilingual support
+- Mobile application
+- Improved model evaluation and explainability
 
-Personalized recommendations
+---
 
-Wellness suggestions
+## Developer
 
-Audio therapy playlists
+<div align="center">
 
-Supportive guidance
+### Sasini Uththara Perera
 
+**BSc (Hons) Computer Science**
 
-🚨 Risk Detection
+University of Plymouth, United Kingdom
 
-The system identifies emotionally sensitive or high-risk entries and alerts administrators for review.
+NSBM Green University, Sri Lanka
 
+Software Engineering • Full-Stack Development • Artificial Intelligence
 
-🔐 Security Features
+<a href="https://linkedin.com/in/sasini-uththara-b06508277">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/pereraksu">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:sasiniuththara341@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-JWT Authentication
+<br/>
 
-Protected Routes
+*Building with purpose. Learning with curiosity.*
 
-Admin Authorization
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081222,100:0369A1&height=100&section=footer" width="100%" alt="" />
 
-Secure API Access
-
-Role-Based Access Control
-
-📄 PDF Reporting
-
-MindTuneX supports downloadable PDF reports for:
-
-User Mood Reports
-
-Emotional Analytics
-
-Admin System Reports
-
-
-🎨 UI/UX Design Highlights
-
-Premium Glassmorphism UI
-
-Dark / Light Mode
-
-Responsive Design
-
-Interactive Charts
-
-Smooth Animations
-
-Emotion-based Color System
-
-
-📚 Future Improvements
-
-Real-time Emotion Monitoring
-
-Voice Emotion Analysis
-
-Therapist Integration
-
-AI Conversational Companion
-
-Multi-language Support
-
-Mobile Application
-
-
-👩‍💻 Developed By
-
-Koralalage Perera
-BSc (Hons) Computer Science
-University of Plymouth
+</div>
